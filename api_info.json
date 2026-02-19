@@ -1,0 +1,81 @@
+{
+  "slug": "6dotauthentiqio",
+  "title": "Authentiq API",
+  "description": "Strong authentication, without the passwords.",
+  "base_url": "https://6-dot-authentiqio.appspot.com",
+  "endpoints": [
+    {
+      "path": "/key",
+      "method": "DELETE",
+      "operation_id": "key_revoke_nosecret",
+      "summary": ""
+    },
+    {
+      "path": "/key",
+      "method": "POST",
+      "operation_id": "key_register",
+      "summary": ""
+    },
+    {
+      "path": "/key/{PK}",
+      "method": "DELETE",
+      "operation_id": "key_revoke",
+      "summary": ""
+    },
+    {
+      "path": "/key/{PK}",
+      "method": "GET",
+      "operation_id": "key_retrieve",
+      "summary": ""
+    },
+    {
+      "path": "/key/{PK}",
+      "method": "POST",
+      "operation_id": "key_update",
+      "summary": ""
+    },
+    {
+      "path": "/key/{PK}",
+      "method": "PUT",
+      "operation_id": "key_bind",
+      "summary": ""
+    },
+    {
+      "path": "/login",
+      "method": "POST",
+      "operation_id": "push_login_request",
+      "summary": ""
+    },
+    {
+      "path": "/scope",
+      "method": "POST",
+      "operation_id": "sign_request",
+      "summary": ""
+    },
+    {
+      "path": "/scope/{job}",
+      "method": "DELETE",
+      "operation_id": "sign_delete",
+      "summary": ""
+    },
+    {
+      "path": "/scope/{job}",
+      "method": "GET",
+      "operation_id": "sign_retrieve",
+      "summary": ""
+    },
+    {
+      "path": "/scope/{job}",
+      "method": "POST",
+      "operation_id": "sign_confirm",
+      "summary": ""
+    },
+    {
+      "path": "/scope/{job}",
+      "method": "PUT",
+      "operation_id": "sign_update",
+      "summary": ""
+    }
+  ],
+  "spec_url": "https://api.apis.guru/v2/specs/6-dot-authentiqio.appspot.com/6/openapi.json"
+}
